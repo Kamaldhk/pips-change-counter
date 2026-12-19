@@ -1,0 +1,27 @@
+Whisker Diner: Pip's Change Counter
+Shift 1 test version, for families. Game by Kamal Ahmed.
+
+Thank you for trying it! Your child helps Pip the kitten run the diner till:
+knowing the coins, counting coins, and paying the exact price. It is made for ages 6 to 9.
+
+HOW TO OPEN IT
+- On a computer: unzip this folder, then double-click index.html.
+  It opens in your web browser (Chrome, Edge, Safari or Firefox). No internet is needed.
+- On a phone or tablet: use the link Kamal sent you. Zip files don't open well on phones.
+
+HOW TO TEST
+- Let your child play on their own for 10 to 15 minutes. Shift 1 has 6 short rounds.
+- Please don't help unless they ask. The light bulb button gives a hint,
+  and after three hints Pip shows the answer. There are no lives and no game over.
+- Your child can stop after any round. Progress is saved on this device.
+- Shifts 2 and 3 say "Coming soon". That is expected in this test.
+
+FOR GROWN-UPS
+- Tap "Grown-ups" on the title screen to see progress, turn music or read-aloud off,
+  or delete progress. It asks you to type a number written in words.
+- Privacy: the game sends nothing anywhere. No accounts, no ads, no names.
+  Progress stays in this browser on this device. Details are in PRIVACY.md.
+
+AFTERWARD
+Please answer the short questions Kamal sends you. Honest answers help most,
+including what was boring, confusing or too easy.

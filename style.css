@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #2a2433; }
+body { display: flex; align-items: center; justify-content: center; touch-action: none;
+       -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+canvas { display: block; touch-action: none; outline: none; }
+noscript { color: #fff4dc; font: 16px/1.4 "Trebuchet MS", system-ui, sans-serif; padding: 24px; text-align: center; }
